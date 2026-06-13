@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom'
 function Home() {
   const [cars, setcars] = useState([])
   const getdata = async () => {
-    const car = await axios.get("http://localhost:3000/carinformation")
+    const car = await axios.get("https://cardekho-backend-hwrs.onrender.com/carinformation")
     setcars(car.data)
   }
   useEffect(() => {
